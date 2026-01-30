@@ -1,0 +1,29 @@
+# Obsidian
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/cache
+.obsidian/plugins/*/
+!.obsidian/plugins/*/manifest.json
+!.obsidian/plugins/*/main.js
+!.obsidian/plugins/*/styles.css
+.trash/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Node modules (if using any JS tools)
+node_modules/
+
+# Keep structure
+!.obsidian/
+!.obsidian/app.json
+!.obsidian/appearance.json
+!.obsidian/core-plugins.json
+!.obsidian/hotkeys.json

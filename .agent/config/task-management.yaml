@@ -1,0 +1,18 @@
+language: "ko"  # Default language: ko (Korean), en (English)
+
+paths:
+  tasks_root: "d:/2026/ttores/tm/Tasks"
+  folders:
+    tasks: "tasks"
+    ideas: "ideas"
+    templates: "templates"
+    memories: "memories"
+    bugs: "bugs"
+    completed: "completed"
+    import: "import"
+
+links:
+  format: "obsidian"  # "obsidian" for [[wiki-links]] or "markdown" for [text](path)
+
+integrations:
+  research_system: false  # Set to true to include research digest in /tm-today

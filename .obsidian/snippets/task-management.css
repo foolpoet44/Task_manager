@@ -1,0 +1,67 @@
+/* Task Management - Custom Styles */
+
+/* 태그 색상 커스터마이징 */
+.tag[href="#task"] {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.tag[href="#idea"] {
+  background-color: #8b5cf6;
+  color: white;
+}
+
+.tag[href="#in-progress"] {
+  background-color: #10b981;
+  color: white;
+}
+
+.tag[href="#noodling"] {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.tag[href="#someday"] {
+  background-color: #6b7280;
+  color: white;
+}
+
+.tag[href="#urgent"] {
+  background-color: #ef4444;
+  color: white;
+  font-weight: bold;
+}
+
+.tag[href="#ai-transformation"] {
+  background-color: #ec4899;
+  color: white;
+}
+
+/* 체크박스 스타일 개선 */
+.markdown-preview-view .task-list-item-checkbox {
+  width: 1.2em;
+  height: 1.2em;
+  margin-right: 0.5em;
+}
+
+.markdown-preview-view .task-list-item-checkbox:checked {
+  background-color: #10b981;
+  border-color: #10b981;
+}
+
+/* YAML frontmatter 스타일 */
+.frontmatter-container {
+  background-color: var(--background-secondary);
+  border-radius: 8px;
+  padding: 1em;
+  margin-bottom: 1em;
+}
+
+/* 헤더 이모지 간격 조정 */
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
